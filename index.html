@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLOTIX - Book More, Pay Less.</title>
+    <meta name="description" content="Unlock exclusive discounts on sports venues when you pay through the app.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="assets/slotix-logo.jpeg">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Phosphor Icons for modern sleek icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Supabase JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo-link">
+                <img src="assets/slotix-logo.jpeg" alt="SLOTIX Logo" class="brand-logo">
+            </a>
+            <div class="nav-links">
+                <a href="#how-it-works">How it Works</a>
+                <a href="#why-slotix">Why Us</a>
+                <a href="#app-preview">Features</a>
+                <a href="#" class="open-modal" data-modal="vendor-onboarding-modal">For Vendors</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-primary nav-btn open-modal" data-modal="start-saving-modal">Start Saving Now</a>
+                <button class="mobile-menu-btn">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="#how-it-works" class="mobile-link">How it Works</a>
+        <a href="#why-slotix" class="mobile-link">Why Us</a>
+        <a href="#app-preview" class="mobile-link">Features</a>
+        <a href="#" class="open-modal mobile-link" data-modal="vendor-onboarding-modal">For Vendors</a>
+        <a href="#" class="btn btn-primary w-full mt-4 mobile-link open-modal" data-modal="start-saving-modal">Start Saving Now</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-pill mb-4 fade-in-up">
+                    <span class="pulse-dot"></span> The #1 Discount Sports Booking App
+                </div>
+                <h1 class="headline fade-in-up delay-1">Book More,<br> <span class="text-neon glow-text">Pay Less.</span></h1>
+                <p class="subheadline fade-in-up delay-2">Unlock exclusive discounts on sports venues when you pay through the app. Stop paying full price for your favorite activities.</p>
+                
+                <div class="hero-ctas fade-in-up delay-3">
+                    <a href="#" class="btn btn-primary btn-pulse btn-lg open-modal" data-modal="start-saving-modal">
+                        Start Saving Now
+                        <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline btn-lg open-modal" data-modal="vendor-onboarding-modal">List Your Venue</a>
+                </div>
+                
+                <div class="trust-badges fade-in-up delay-4">
+                    <div class="badge">
+                        <i class="ph-fill ph-shield-check text-neon"></i>
+                        <span>Secure Payments</span>
+                    </div>
+                    <div class="badge">
+                        <i class="ph-fill ph-lightning text-neon"></i>
+                        <span>Instant Booking</span>
+                    </div>
+                    <div class="badge">
+                        <i class="ph-fill ph-prohibit text-neon"></i>
+                        <span>No Hidden Fees</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual fade-in">
+                <div class="glow-bg"></div>
+                <img src="assets/glowing_sports_ball.png" alt="Glowing Sports Ball" class="floating-orb">
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="section bg-darker overflow-hidden" id="community">
+        <div class="container relative z-10">
+            <div class="community-banner glass-card border-neon-subtle">
+                <div class="glow-bg-corner" style="top: -100px; left: -100px; bottom: auto; right: auto;"></div>
+                
+                <div class="community-content">
+                    <div class="badge-pill mb-4 border-neon fade-in-up">
+                        <span class="pulse-dot"></span> Growing Fast: 5k+ Members
+                    </div>
+                    <h2 class="section-title fade-in-up delay-1">Join the <span class="text-neon glow-text">SLOTIX</span> Community</h2>
+                    <p class="section-subtitle text-left mb-6 fade-in-up delay-2">Be part of a movement that plays more and pays less. Follow us for exclusive deals, venue drops, and early access.</p>
+                    
+                    <div class="flex flex-wrap gap-4 fade-in-up delay-3">
+                        <a href="https://www.instagram.com/slot_ix/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-pulse btn-lg">
+                            <i class="ph-fill ph-instagram-logo text-xl"></i>
+                            Follow Slotix on Instagram
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+                            Join the Community
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="community-visual fade-in-up delay-4">
+                    <a href="https://www.instagram.com/slot_ix/" target="_blank" rel="noopener noreferrer" class="social-feature-card glass-card hover-glow">
+                        <div class="social-icon-large bg-neon">
+                            <i class="ph-fill ph-instagram-logo"></i>
+                        </div>
+                        <div class="social-feature-text">
+                            <h4>Instagram</h4>
+                            <p>@slotix.app • Daily Deals</p>
+                        </div>
+                        <i class="ph-bold ph-arrow-up-right ml-auto text-neon text-xl"></i>
+                    </a>
+                    
+                    <div class="social-grid">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-mini-card glass-card hover-glow">
+                            <i class="ph-fill ph-linkedin-logo"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-mini-card glass-card hover-glow">
+                            <i class="ph-fill ph-twitter-logo"></i>
+                            <span>Twitter</span>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-mini-card glass-card hover-glow">
+                            <i class="ph-fill ph-youtube-logo"></i>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem -> Solution Section -->
+    <section class="section" id="solution">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">The Problem vs <span class="text-neon">The SLOTIX Way</span></h2>
+                <p class="section-subtitle">We are fixing the broken sports booking industry.</p>
+            </div>
+            
+            <div class="grid-3">
+                <div class="card glass-card hover-glow">
+                    <div class="card-icon error">
+                        <i class="ph-fill ph-money"></i>
+                    </div>
+                    <h3>High Prices</h3>
+                    <p class="text-muted mb-4">Other platforms charge full price with zero incentives for regular players.</p>
+                    <div class="solution-box">
+                        <i class="ph-bold ph-check text-neon"></i>
+                        <span>SLOTIX gives 15–50% OFF</span>
+                    </div>
+                </div>
+                
+                <div class="card glass-card hover-glow">
+                    <div class="card-icon error">
+                        <i class="ph-fill ph-eye-closed"></i>
+                    </div>
+                    <h3>No Transparency</h3>
+                    <p class="text-muted mb-4">Hidden fees and confusing booking processes ruin the experience.</p>
+                    <div class="solution-box">
+                        <i class="ph-bold ph-check text-neon"></i>
+                        <span>Discounts unlock on payment</span>
+                    </div>
+                </div>
+                
+                <div class="card glass-card hover-glow">
+                    <div class="card-icon error">
+                        <i class="ph-fill ph-storefront"></i>
+                    </div>
+                    <h3>Costly for Vendors</h3>
+                    <p class="text-muted mb-4">Venues lose margins paying high commissions to booking platforms.</p>
+                    <div class="solution-box">
+                        <i class="ph-bold ph-check text-neon"></i>
+                        <span>Vendors list for FREE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section bg-darker" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How <span class="text-neon">SLOTIX</span> Works</h2>
+                <p class="section-subtitle">Four simple steps to your next game at a fraction of the cost.</p>
+            </div>
+            
+            <div class="timeline-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="ph-fill ph-map-pin"></i>
+                    </div>
+                    <h3>Browse Venues</h3>
+                    <p class="text-muted">Find top-rated turfs, gyms, and courts near your location instantly.</p>
+                </div>
+                <div class="step-connector"></div>
+                
+                <div class="step-card mt-md">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="ph-fill ph-credit-card"></i>
+                    </div>
+                    <h3>Pay via App</h3>
+                    <p class="text-muted">Secure your slot with our seamless in-app payment system.</p>
+                </div>
+                <div class="step-connector"></div>
+                
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="ph-fill ph-lock-key-open"></i>
+                    </div>
+                    <h3>Unlock Discount</h3>
+                    <p class="text-muted">Get 15-50% off instantly when you complete the payment.</p>
+                </div>
+                <div class="step-connector"></div>
+                
+                <div class="step-card mt-md">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class="ph-fill ph-qr-code"></i>
+                    </div>
+                    <h3>Scan & Play</h3>
+                    <p class="text-muted">Show your dynamic QR code at the venue and start playing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Preview Section -->
+    <section class="section overflow-hidden" id="app-preview">
+        <div class="container flex-row">
+            <div class="content-half">
+                <h2 class="section-title mb-4">The ultimate <br><span class="text-neon">booking experience</span></h2>
+                <p class="section-subtitle text-left mb-6">Designed for speed, clarity, and savings. Our app makes finding and booking your next game effortless.</p>
+                
+                <ul class="feature-list">
+                    <li>
+                        <i class="ph-fill ph-check-circle text-neon"></i>
+                        <div>
+                            <strong>Real-time availability</strong>
+                            <p class="text-muted">See exactly when slots are open.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-check-circle text-neon"></i>
+                        <div>
+                            <strong>Smart pricing display</strong>
+                            <p class="text-muted">Know exactly how much you save.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-check-circle text-neon"></i>
+                        <div>
+                            <strong>Instant QR verification</strong>
+                            <p class="text-muted">No more waiting at the reception.</p>
+                        </div>
+                    </li>
+                </ul>
+                
+                <div class="mt-8 flex gap-4">
+                    <a href="#" class="store-btn open-modal" data-modal="download-modal">
+                        <i class="ph-fill ph-apple-logo"></i>
+                        <div>
+                            <span class="small">Download on the</span>
+                            <strong>App Store</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="store-btn open-modal" data-modal="download-modal">
+                        <i class="ph-fill ph-google-play-logo"></i>
+                        <div>
+                            <span class="small">GET IT ON</span>
+                            <strong>Google Play</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="visual-half">
+                <div class="app-mockup-wrapper">
+                    <div class="glow-bg-large"></div>
+                    <img src="assets/slotix_app_ui.png" alt="SLOTIX App Mockup" class="app-mockup float-animation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cinematic Sports Experience Section -->
+    <section class="cinematic-sports-section" id="sports-experience">
+        <div class="sticky-container">
+            <!-- Frame 1: Football Turf -->
+            <div class="sport-frame active" id="frame-1">
+                <div class="cinematic-bg turf-bg"></div>
+                <div class="cinematic-overlay"></div>
+                <div class="frame-content">
+                    <div class="floating-tag tag-left">
+                        <i class="ph-bold ph-tag text-neon"></i> 40% OFF
+                    </div>
+                    <div class="floating-tag tag-right">
+                        <i class="ph-bold ph-wallet text-neon"></i> ₹300 Saved
+                    </div>
+                    <h2 class="cinematic-text font-black glow-text">
+                        "From high-energy <br>turf battles <span class="text-neon">⚽</span>"
+                    </h2>
+                </div>
+            </div>
+            <!-- Frame 2: Cricket -->
+            <div class="sport-frame" id="frame-2">
+                <div class="cinematic-bg cricket-bg"></div>
+                <div class="cinematic-overlay"></div>
+                <div class="frame-content">
+                    <div class="floating-tag tag-top">
+                        <i class="ph-bold ph-lightning text-neon"></i> Instant Booking
+                    </div>
+                    <h2 class="cinematic-text font-black glow-text">
+                        "To late-night cricket<br>sessions under lights <span class="text-neon">🏏</span>"
+                    </h2>
+                </div>
+            </div>
+            <!-- Frame 3: Snooker -->
+            <div class="sport-frame" id="frame-3">
+                <div class="cinematic-bg snooker-bg"></div>
+                <div class="cinematic-overlay"></div>
+                <div class="frame-content">
+                    <div class="floating-tag tag-left">
+                        <i class="ph-bold ph-star text-neon"></i> Premium Venues
+                    </div>
+                    <h2 class="cinematic-text font-black glow-text">
+                        "To precision indoor<br>games like snooker <span class="text-neon">🎱</span>"
+                    </h2>
+                </div>
+            </div>
+            <!-- Frame 4: Finale -->
+            <div class="sport-frame" id="frame-4">
+                <div class="cinematic-bg finale-bg"></div>
+                <div class="cinematic-overlay dark-overlay"></div>
+                <div class="frame-content text-center">
+                    <div class="badge-pill border-neon mb-6">
+                        <span class="pulse-dot"></span> The Ultimate Sports Platform
+                    </div>
+                    <h2 class="text-6xl md:text-8xl font-black mb-6 glow-text text-white cinematic-text-finale">
+                        One platform.<br>Every game.<br><span class="text-neon">SLOTIX.</span>
+                    </h2>
+                    <div class="grid-of-sports">
+                        <div class="sport-icon-wrapper hover-glow"><i class="ph-fill ph-volleyball text-neon"></i></div>
+                        <div class="sport-icon-wrapper hover-glow"><i class="ph-fill ph-tennis-ball text-neon"></i></div>
+                        <div class="sport-icon-wrapper hover-glow"><i class="ph-fill ph-soccer-ball text-neon"></i></div>
+                        <div class="sport-icon-wrapper hover-glow"><i class="ph-fill ph-basketball text-neon"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why SLOTIX Section -->
+    <section class="section bg-darker" id="why-slotix">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Why Choose <span class="text-neon">SLOTIX</span></h2>
+                <p class="section-subtitle">More than just a booking platform. We are a sports community.</p>
+            </div>
+            
+            <div class="grid-4">
+                <div class="feature-card glass-card hover-glow">
+                    <i class="ph-fill ph-tag text-neon mb-4 text-3xl"></i>
+                    <h4>15–50% OFF</h4>
+                    <p class="text-muted text-sm">Massive discounts on every booking made through the app.</p>
+                </div>
+                
+                <div class="feature-card glass-card hover-glow">
+                    <i class="ph-fill ph-gift text-neon mb-4 text-3xl"></i>
+                    <h4>Exclusive Deals</h4>
+                    <p class="text-muted text-sm">Payment-gated deals you won't find anywhere else.</p>
+                </div>
+                
+                <div class="feature-card glass-card hover-glow">
+                    <i class="ph-fill ph-storefront text-neon mb-4 text-3xl"></i>
+                    <h4>Free For Vendors</h4>
+                    <p class="text-muted text-sm">Zero upfront cost for venues to list their facilities.</p>
+                </div>
+                
+                <div class="feature-card glass-card hover-glow">
+                    <i class="ph-fill ph-coins text-neon mb-4 text-3xl"></i>
+                    <h4>Earn Rewards</h4>
+                    <p class="text-muted text-sm">Accumulate credits with every game to use on future bookings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <div class="stats-row mb-12">
+                <div class="stat-item">
+                    <h3 class="stat-number">1000+</h3>
+                    <p class="stat-label">Active Users</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">50+</h3>
+                    <p class="stat-label">Premium Venues</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">₹2M+</h3>
+                    <p class="stat-label">Saved by Users</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">4.9/5</h3>
+                    <p class="stat-label">App Rating</p>
+                </div>
+            </div>
+            
+            <div class="testimonials grid-3">
+                <div class="testimonial-card glass-card">
+                    <div class="rating text-neon mb-2">★★★★★</div>
+                    <p class="quote">"I play football 3 times a week. SLOTIX saves me over ₹2000 a month. The app is incredibly smooth and the QR unlock is magic."</p>
+                    <div class="author mt-4 flex items-center gap-3">
+                        <div class="avatar bg-gray">RA</div>
+                        <div>
+                            <strong>Rahul A.</strong>
+                            <p class="text-xs text-muted">Regular Player</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card glass-card">
+                    <div class="rating text-neon mb-2">★★★★★</div>
+                    <p class="quote">"Finally a transparent booking app. No hidden platform fees at checkout. You see the price, you get the discount, you play."</p>
+                    <div class="author mt-4 flex items-center gap-3">
+                        <div class="avatar bg-gray">SK</div>
+                        <div>
+                            <strong>Sneha K.</strong>
+                            <p class="text-xs text-muted">Badminton Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card glass-card border-neon-subtle">
+                    <div class="rating text-neon mb-2">★★★★★</div>
+                    <p class="quote">"As a venue owner, the zero listing fee model is a breath of fresh air. It fills up our empty slots through dynamic pricing."</p>
+                    <div class="author mt-4 flex items-center gap-3">
+                        <div class="avatar bg-gray">VM</div>
+                        <div>
+                            <strong>Vikram M.</strong>
+                            <p class="text-xs text-muted">Turf Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Vendors Section -->
+    <section class="section" id="vendors">
+        <div class="container">
+            <div class="vendor-banner glass-card border-neon-subtle flex-row items-center p-8 rounded-2xl relative overflow-hidden">
+                <div class="glow-bg-corner"></div>
+                <div class="vendor-content relative z-10 w-2/3">
+                    <div class="badge-pill mb-4 border-neon">For Venue Owners</div>
+                    <h2 class="text-4xl font-bold mb-4">List your venue for <span class="text-neon">FREE</span></h2>
+                    <p class="text-lg text-muted mb-6">Join 50+ venues filling their empty slots and maximizing revenue without paying exorbitant commissions.</p>
+                    
+                    <ul class="vendor-benefits grid grid-cols-2 gap-4 mb-8">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-neon"></i> Zero upfront cost</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-neon"></i> More bookings</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-neon"></i> Dynamic pricing control</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-neon"></i> Analytics dashboard</li>
+                    </ul>
+                    
+                    <a href="#" class="btn btn-primary btn-lg open-modal" data-modal="vendor-onboarding-modal">Partner With Us</a>
+                </div>
+                <div class="vendor-visual relative z-10 w-1/3 flex justify-center">
+                    <i class="ph-duotone ph-buildings text-9xl text-neon drop-shadow-neon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section final-cta" id="cta">
+        <div class="container text-center relative z-10">
+            <h2 class="text-5xl md:text-6xl font-black mb-6">Stop paying full price.<br>Start using <span class="text-neon glow-text">SLOTIX</span>.</h2>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">Join thousands of players who are booking premium venues at discounted rates every day.</p>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#" class="btn btn-primary btn-pulse btn-xl open-modal" data-modal="start-saving-modal">
+                    Start Saving Now
+                    <i class="ph-bold ph-arrow-right"></i>
+                </a>
+                <a href="#" class="btn btn-outline btn-xl open-modal" data-modal="vendor-onboarding-modal">List Your Venue</a>
+            </div>
+        </div>
+        <div class="glow-bg-massive"></div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-darker" id="faq">
+        <div class="container max-w-3xl">
+            <div class="section-header text-center">
+                <h2 class="section-title">Frequently Asked <span class="text-neon">Questions</span></h2>
+            </div>
+            
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How do discounts work?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>SLOTIX negotiates exclusive rates with venues. When you book and pay through our app, the discount is instantly applied to your total. No promo codes needed.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Why is payment required on the app?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Payment on the app allows us to guarantee your booking to the vendor and securely unlock the heavily discounted rate. This ensures a seamless, cashless experience at the venue.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is the refund policy?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can cancel your booking up to 4 hours before the slot time for a full refund. Cancellations within 4 hours may be subject to a nominal cancellation fee.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can vendors join for free?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! Venue owners can list their facilities on SLOTIX completely free of charge. We only take a small performance-based fee on successful bookings.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How does the QR verification work?</span>
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Once you book, a dynamic QR code is generated in your app. Simply scan this QR code at the venue's reception or entrance to verify your booking instantly.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="security-trust mt-12 pt-8 border-t border-gray-800 flex flex-wrap justify-center gap-8 text-sm text-muted">
+                <div class="flex items-center gap-2"><i class="ph-fill ph-lock-key text-neon"></i> Secure Payments</div>
+                <div class="flex items-center gap-2"><i class="ph-fill ph-shield text-neon"></i> Data Protection</div>
+                <div class="flex items-center gap-2"><i class="ph-fill ph-headset text-neon"></i> 24/7 Support</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Social Pill -->
+    <a href="https://www.instagram.com/slot_ix/" target="_blank" rel="noopener noreferrer" class="floating-social">
+        <div class="floating-icon">
+            <i class="ph-fill ph-instagram-logo"></i>
+        </div>
+        <span class="floating-text">Follow Us</span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top grid-4 border-b border-gray-800 pb-12 mb-8">
+                <div class="footer-brand col-span-1 md:col-span-2 lg:col-span-1">
+                    <a href="#" class="logo-link mb-4 inline-block scroll-top">
+                        <img src="assets/slotix-logo.jpeg" alt="SLOTIX Logo" class="brand-logo-footer">
+                    </a>
+                    <p class="text-muted text-sm mb-6 max-w-xs">The discount-first sports & activity booking platform. Book venues at discounted prices and unlock deals exclusively via the app.</p>
+                    <div class="social-links flex gap-4">
+                        <a href="https://www.instagram.com/slot_ix/" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="ph-fill ph-twitter-logo"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="ph-fill ph-linkedin-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="open-modal" data-modal="venues-modal">Browse Venues</a></li>
+                        <li><a href="#" class="open-modal" data-modal="download-modal">Download App</a></li>
+                        <li><a href="#how-it-works">How it Works</a></li>
+                        <li><a href="#why-slotix">Why SLOTIX</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Partners</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="open-modal" data-modal="vendor-onboarding-modal">List Your Venue</a></li>
+                        <li><a href="#" class="open-modal" data-modal="vendor-dashboard-modal">Vendor Dashboard</a></li>
+                        <li><a href="#solution">Pricing</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#community">About Us</a></li>
+                        <li><a href="#" class="open-modal" data-modal="contact-modal">Contact</a></li>
+                        <li><a href="#" class="open-modal" data-modal="privacy-modal">Privacy Policy</a></li>
+                        <li><a href="#" class="open-modal" data-modal="terms-modal">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom flex flex-col md:flex-row justify-between items-center text-sm text-muted">
+                <p>&copy; 2026 SLOTIX Technologies Inc. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 flex gap-6">
+                    <a href="mailto:hello@slotix.app" class="hover-neon transition"><i class="ph-fill ph-envelope-simple mr-1"></i> hello@slotix.app</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Venues Modal -->
+    <div class="modal-overlay" id="venues-modal">
+        <div class="modal-container">
+            <button class="modal-close"><i class="ph ph-x"></i></button>
+            <h3 class="text-3xl font-bold mb-6">Explore <span class="text-neon">Venues</span></h3>
+            <div class="grid-2 gap-4">
+                <div class="glass-card p-4">
+                    <img src="https://images.unsplash.com/photo-1518605368461-1ee125225281?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Turf" class="w-full h-32 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold">Neon Sports Turf</h4>
+                    <p class="text-sm text-muted">₹1200 <span class="text-neon line-through">₹2000</span></p>
+                    <button class="btn btn-primary w-full mt-2 py-2 text-sm modal-close-btn">Book Now</button>
+                </div>
+                <div class="glass-card p-4">
+                    <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Cricket" class="w-full h-32 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold">Elite Cricket Ground</h4>
+                    <p class="text-sm text-muted">₹800 <span class="text-neon line-through">₹1200</span></p>
+                    <button class="btn btn-primary w-full mt-2 py-2 text-sm modal-close-btn">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Download Modal -->
+    <div class="modal-overlay" id="download-modal">
+        <div class="modal-container text-center max-w-md">
+            <button class="modal-close"><i class="ph ph-x"></i></button>
+            <div class="w-16 h-16 bg-neon text-black rounded-full flex items-center justify-center text-3xl mx-auto mb-6 shadow-neon">
+                <i class="ph-bold ph-rocket-launch"></i>
+            </div>
+            <h3 class="text-3xl font-bold mb-4">Coming <span class="text-neon">Soon</span></h3>
+            <p class="text-muted mb-6">We're launching on the App Store and Google Play shortly. Join the waitlist for early access!</p>
+            <form id="waitlist-form" class="flex gap-2">
+                <input type="email" id="waitlist-email" placeholder="Enter your email" class="form-input flex-1" required>
+                <button type="submit" class="btn btn-primary">Notify Me</button>
+            </form>
+            <div id="waitlist-msg" class="text-neon mt-4 hidden font-bold"></div>
+        </div>
+    </div>
+
+    <!-- Vendor Onboarding Modal -->
+    <div class="modal-overlay" id="vendor-onboarding-modal">
+        <div class="modal-container max-w-lg">
+            <button class="modal-close"><i class="ph ph-x"></i></button>
+            <h3 class="text-3xl font-bold mb-2">List Your <span class="text-neon">Venue</span></h3>
+            <p class="text-muted mb-6">Zero upfront cost. Fill your empty slots today.</p>
+            <form id="vendor-form" class="flex flex-col gap-4">
+                <input type="text" id="vendor-name" placeholder="Your Name" class="form-input" required>
+                <input type="text" id="vendor-venue" placeholder="Venue Name" class="form-input" required>
+                <input type="text" id="vendor-location" placeholder="Location" class="form-input" required>
+                <input type="tel" id="vendor-phone" placeholder="Contact Number" class="form-input" required>
+                <button type="submit" class="btn btn-primary w-full mt-2">Submit Application</button>
+            </form>
+            <div id="vendor-msg" class="text-neon mt-4 hidden font-bold text-center"></div>
+        </div>
+    </div>
+
+    <!-- Vendor Dashboard Modal -->
+    <div class="modal-overlay" id="vendor-dashboard-modal">
+        <div class="modal-container max-w-2xl">
+            <button class="modal-close"><i class="ph ph-x"></i></button>
+            <h3 class="text-2xl font-bold mb-6">Vendor <span class="text-neon">Dashboard Preview</span></h3>
+            <div class="grid-3 mb-6">
+                <div class="glass-card p-4 text-center">
+                    <p class="text-muted text-sm">Today's Bookings</p>
+                    <p class="text-2xl font-bold text-neon">24</p>
+                </div>
+                <div class="glass-card p-4 text-center">
+                    <p class="text-muted text-sm">Revenue</p>
+                    <p class="text-2xl font-bold text-neon">₹18,500</p>
+                </div>
+                <div class="glass-card p-4 text-center">
+                    <p class="text-muted text-sm">Empty Slots Filled</p>
+                    <p class="text-2xl font-bold text-neon">85%</p>
+                </div>
+            </div>
+            <div class="glass-card h-40 flex items-center justify-center border-dashed">
+                <p class="text-muted flex flex-col items-center"><i class="ph ph-chart-line-up text-3xl mb-2"></i>Interactive charts coming soon...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div class="modal-overlay" id="contact-modal">
+        <div class="modal-container max-w-md">
+            <button class="modal-close"><i class="ph ph-x"></i></button>
+            <h3 class="text-3xl font-bold mb-6">Get in <span class="text-neon">Touch</span></h3>
+            <form id="contact-form" class="flex flex-col gap-4">
+                <input type="text" id="contact-name" placeholder="Name" class="form-input" required>
+                <input type="email" id="contact-email" placeholder="Email" class="form-input" required>
+                <textarea id="contact-message" placeholder="Your message..." class="form-input min-h-[100px]" required></textarea>
+                <button type="submit" class="btn btn-primary w-full mt-2">Send Message</button>
+            </form>
+            <div id="contact-msg" class="text-neon mt-4 hidden font-bold text-center"></div>
+        </div>
+    </div>
+
+    <!-- Privacy Modal -->
+    <div class="modal-overlay" id="privacy-modal">
+        <div class="modal-container max-w-2xl max-h-[80vh] overflow-y-auto">
+            <button class="modal-close"><i class="ph ph-x"></i></button>
+            <h3 class="text-3xl font-bold mb-6">Privacy <span class="text-neon">Policy</span></h3>
+            <div class="text-muted space-y-4">
+                <p>Last updated: May 2026</p>
+                <h4 class="text-white font-bold mt-4">1. Information We Collect</h4>
+                <p>We collect information you provide directly to us when you create an account, make a booking, or communicate with us.</p>
+                <h4 class="text-white font-bold mt-4">2. How We Use Your Information</h4>
+                <p>We use the information we collect to provide, maintain, and improve our services, to process transactions, and to communicate with you.</p>
+                <p class="italic mt-4 text-xs">Note: This is a placeholder for the full privacy policy.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms Modal -->
+    <div class="modal-overlay" id="terms-modal">
+        <div class="modal-container max-w-2xl max-h-[80vh] overflow-y-auto">
+            <button class="modal-close"><i class="ph ph-x"></i></button>
+            <h3 class="text-3xl font-bold mb-6">Terms of <span class="text-neon">Service</span></h3>
+            <div class="text-muted space-y-4">
+                <p>Last updated: May 2026</p>
+                <h4 class="text-white font-bold mt-4">1. Acceptance of Terms</h4>
+                <p>By accessing or using the SLOTIX platform, you agree to be bound by these Terms of Service.</p>
+                <h4 class="text-white font-bold mt-4">2. Booking and Cancellation</h4>
+                <p>All bookings are subject to availability. Cancellations must be made at least 4 hours in advance for a full refund.</p>
+                <p class="italic mt-4 text-xs">Note: This is a placeholder for the full terms of service.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Start Saving Modal -->
+    <div class="modal-overlay" id="start-saving-modal">
+        <div class="modal-container text-center max-w-md">
+            <button class="modal-close"><i class="ph ph-x"></i></button>
+            <div class="w-16 h-16 bg-neon text-black rounded-full flex items-center justify-center text-3xl mx-auto mb-6 shadow-neon">
+                <i class="ph-bold ph-ticket"></i>
+            </div>
+            <h3 class="text-3xl font-bold mb-2">Start Saving with <span class="text-neon">SLOTIX</span></h3>
+            <p class="text-muted mb-6">Get early access to exclusive discounts on sports venues.</p>
+            <form id="early-access-form" class="flex flex-col gap-4">
+                <input type="text" id="early-name" placeholder="Your Name" class="form-input" required>
+                <input type="email" id="early-email" placeholder="Your Email" class="form-input" required>
+                <button type="submit" class="btn btn-primary w-full mt-2">Get Early Access</button>
+            </form>
+            <div id="early-msg" class="text-neon mt-4 hidden font-bold text-center"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
